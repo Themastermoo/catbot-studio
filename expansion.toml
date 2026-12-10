@@ -1,0 +1,12 @@
+# What Catbot reads to know this expansion. A draft: the format is settled with Catbot's
+# expansion host, and changes to it only ever add things.
+
+# The expansion's id, as Catbot names it in Settings › Expansions and in its folders.
+id = "studio"
+name = "Catbot Studio"
+version = "0.1.0"
+licence = "AGPL-3.0-or-later"
+
+# The Catbot versions this Studio works with. Outside this range, Catbot switches the Studio off
+# and says it needs an update.
+works_with = ">=0.2.15, <0.3.0"

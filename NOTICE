@@ -1,0 +1,14 @@
+Catbot Studio
+Copyright 2026 David Morrison
+
+Licensed under the GNU Affero General Public License, version 3 or (at your
+option) any later version (see LICENSE). If you change Catbot Studio and let
+people use it over a network, you must offer them the source of your version.
+
+Catbot Studio is an expansion for Catbot (https://github.com/Themastermoo/catbot),
+which is licensed under the Apache License, Version 2.0. Where Catbot Studio
+uses Catbot's code, that code stays under Apache-2.0 and Catbot's NOTICE comes
+with it.
+
+ComfyUI (GPL-3.0), which Catbot Studio drives, is a separate program that is
+downloaded and run on its own; none of its code is included here.
